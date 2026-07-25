@@ -35,7 +35,7 @@ class Carro {
         return capacidadeTanque;
     }
 
-    double ValorCombustivel (double Valorgasolina){
+    double getValorCombustivel (double Valorgasolina){
         return capacidadeTanque * Valorgasolina;
     }
 }
